@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YOGYA 🇮🇳 — One Profile. Every Opportunity.</title>
+  <meta name="description" content="Personalized government opportunity discovery platform for Indian citizens with deterministic rule-based matching.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            govblue: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+              950: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/static/css/style.css">
+
+  <!-- React 18 & Babel Standalone -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased font-sans">
+  <div id="root"></div>
+
+  <!-- Data and React Components (JSX parsed via Babel Standalone) -->
+  <script type="text/babel" src="/static/js/data/defaultProfiles.js"></script>
+  <script type="text/babel" src="/static/js/components/Navbar.js"></script>
+  <script type="text/babel" src="/static/js/components/Hero.js"></script>
+  <script type="text/babel" src="/static/js/components/OpportunityCard.js"></script>
+  <script type="text/babel" src="/static/js/components/DetailsModal.js"></script>
+  <script type="text/babel" src="/static/js/components/ProfileWizard.js"></script>
+  <script type="text/babel" src="/static/js/components/Dashboard.js"></script>
+  <script type="text/babel" src="/static/js/components/DocumentLocker.js"></script>
+  <script type="text/babel" src="/static/js/components/DeadlineTracker.js"></script>
+  <script type="text/babel" src="/static/js/components/AIAssistant.js"></script>
+  <script type="text/babel" src="/static/js/components/AdminPanel.js"></script>
+  <script type="text/babel" src="/static/js/app.js"></script>
+</body>
+</html>
